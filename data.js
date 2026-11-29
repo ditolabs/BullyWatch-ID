@@ -8,7 +8,7 @@
 
 window.BULLY_DATA = {
 
-  lastUpdated: "2026-11-29T14:45:00Z",
+  lastUpdated: "2026-11-29T14:55:00Z",
 
   geoCoords: {
     "Jakarta Utara": [
@@ -40,7 +40,7 @@ window.BULLY_DATA = {
         112.017
     ],
     "Cilacap": [
-        -7.702,
+        -7.703,
         109.015
     ],
     "Tangerang Selatan": [
@@ -96,8 +96,8 @@ window.BULLY_DATA = {
         119.432
     ],
     "Langkat": [
-        3.738,
-        98.243
+        3.754,
+        98.324
     ],
     "Sumedang": [
         -6.838,
@@ -180,7 +180,7 @@ window.BULLY_DATA = {
         116.116
     ],
     "Ponorogo": [
-        -7.868,
+        -7.871,
         111.462
     ],
     "Solo": [
@@ -226,6 +226,34 @@ window.BULLY_DATA = {
     "Karawang": [
         -6.307,
         107.307
+    ],
+    "Sidenreng Rappang": [
+        -3.856,
+        119.882
+    ],
+    "Batam": [
+        1.13,
+        104.052
+    ],
+    "Ogan Ilir": [
+        -3.433,
+        104.664
+    ],
+    "Sukoharjo": [
+        -7.683,
+        110.84
+    ],
+    "Samarinda": [
+        -0.502,
+        117.153
+    ],
+    "Denpasar": [
+        -8.67,
+        115.212
+    ],
+    "Gowa": [
+        -5.321,
+        119.539
     ]
 },
 
@@ -259,6 +287,20 @@ window.BULLY_DATA = {
         "id": 2
     },
     {
+        "tanggal": "2026-08-19",
+        "lokasi": "SMP Negeri 1 Sidrap",
+        "kabupaten": "Sidenreng Rappang",
+        "provinsi": "Sulawesi Selatan",
+        "jenjang": "SMP",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "Mediasi Dinas Pendidikan & Diversi Polsek",
+        "kronologi": "Seorang siswi SMP dikeroyok dan dijambak oleh tiga siswi lainnya di belakang ruang kelas usai jam pulang sekolah.",
+        "sumber": "Tribun Timur / Viral Sosmed",
+        "url_berita": "https://www.google.com/search?q=kasus+perundungan+siswi+smp+sidrap",
+        "id": 3
+    },
+    {
         "tanggal": "2026-02-13",
         "lokasi": "SMK Swasta di Kawasan Tegalsari",
         "kabupaten": "Surabaya",
@@ -270,7 +312,7 @@ window.BULLY_DATA = {
         "kronologi": "Siswa Anak Berkebutuhan Khusus (ABK) berinisial AM (16) dikeroyok dan diintimidasi secara beramai-ramai oleh belasan teman sekolahnya hingga videonya viral di media sosial.",
         "sumber": "Viral Sosmed (Instagram/TikTok) & Detikcom",
         "url_berita": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8366353/miris-siswa-abk-di-surabaya-dikeroyok-belasan-teman",
-        "id": 3
+        "id": 4
     },
     {
         "tanggal": "2025-11-16",
@@ -284,7 +326,21 @@ window.BULLY_DATA = {
         "kronologi": "Siswa kelas 7 berinisial MH (13) meninggal dunia di RS Fatmawati usai dipukul menggunakan bangku besi oleh teman sekelasnya di dalam ruangan kelas.",
         "sumber": "IDN Times / Kompas.com",
         "url_berita": "https://www.idntimes.com/news/indonesia/9-kasus-perundungan-berujung-maut-di-indonesia-terbaru-siswi-malang-00-7lwyz-pm1m21",
-        "id": 4
+        "id": 5
+    },
+    {
+        "tanggal": "2025-11-12",
+        "lokasi": "SMK Negeri 1 Batam",
+        "kabupaten": "Batam",
+        "provinsi": "Kepulauan Riau",
+        "jenjang": "SMK",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "Penyelidikan Polresta Barelang",
+        "kronologi": "Siswa kelas 10 dianiaya di area parkiran sekolah oleh kakak kelas karena menolak memberikan uang rokok.",
+        "sumber": "Batam Pos / Tribun Batam",
+        "url_berita": "https://www.google.com/search?q=kasus+penganiayaan+siswa+smk+batam",
+        "id": 6
     },
     {
         "tanggal": "2025-11-04",
@@ -298,7 +354,7 @@ window.BULLY_DATA = {
         "kronologi": "Santri berinisial FAS (14) mengalami luka lebam berat di sekujur tubuh dan trauma mendalam akibat perundungan fisik berulang oleh teman sekamarnya.",
         "sumber": "Viral Instagram / Laporan Warga",
         "url_berita": "https://surabaya.kompas.com/read/2025/11/04/220003378/cerita-santri-korban-bullying-dan-kekerasan-fisik-di-ponpes-lamongan",
-        "id": 5
+        "id": 7
     },
     {
         "tanggal": "2025-10-31",
@@ -312,7 +368,35 @@ window.BULLY_DATA = {
         "kronologi": "Seorang santri di bawah umur nekat membakar asrama pondok pesantren akibat akumulasi depresi berat sering dirundung dan dikucilkan oleh rekan-rekannya.",
         "sumber": "Liputan6.com",
         "url_berita": "https://www.liputan6.com/regional/read/6206987/kronologi-santri-bakar-asrama-ponpes-di-aceh-besar-usai-diduga-alami-perundungan",
-        "id": 6
+        "id": 8
+    },
+    {
+        "tanggal": "2025-10-08",
+        "lokasi": "Pondok Pesantren di Ogan Ilir",
+        "kabupaten": "Ogan Ilir",
+        "provinsi": "Sumatera Selatan",
+        "jenjang": "Pesantren",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "2 Santri Senior Ditetapkan ABH Polres Ogan Ilir",
+        "kronologi": "Santri yunior berinisial FR (14) disetrika bagian punggungnya oleh santri senior karena tuduhan kehilangan barang di asrama.",
+        "sumber": "Kompas.com / Detik Sumsel",
+        "url_berita": "https://www.google.com/search?q=santri+ogan+ilir+disetrika+senior",
+        "id": 9
+    },
+    {
+        "tanggal": "2025-08-25",
+        "lokasi": "SMP Negeri 2 Sukoharjo",
+        "kabupaten": "Sukoharjo",
+        "provinsi": "Jawa Tengah",
+        "jenjang": "SMP",
+        "kategori": "Cyberbullying",
+        "korban": 1,
+        "status_hukum": "Pendampingan PPA Sukoharjo",
+        "kronologi": "Siswa menjadi korban doxxing dan cemoohan fitnah di grup media sosial WhatsApp dan TikTok yang dibuat teman-temannya.",
+        "sumber": "Solopos / Radar Solo",
+        "url_berita": "https://www.google.com/search?q=kasus+cyberbullying+siswa+smp+sukoharjo",
+        "id": 10
     },
     {
         "tanggal": "2025-08-15",
@@ -326,7 +410,7 @@ window.BULLY_DATA = {
         "kronologi": "Santri berusia 12 tahun meninggal dunia usai dianiaya oleh tiga kakak kelasnya di lingkungan pondok pesantren dengan dalih penegakan disiplin santri.",
         "sumber": "Tribunnews.com",
         "url_berita": "https://www.tribunnews.com/regional/7769528/3-kasus-kekerasan-di-pondok-pesantren-santri-di-wonogiri-tewas-dianiaya-disebut-karena-susah-mandi",
-        "id": 7
+        "id": 11
     },
     {
         "tanggal": "2025-05-13",
@@ -340,7 +424,7 @@ window.BULLY_DATA = {
         "kronologi": "Siswa taruna yunior mengalami penganiayaan fisik oleh kakak kelasnya di asrama sekolah setelah dipaksa melakukan push-up dan pemukulan fisik.",
         "sumber": "Kompas.com / Tribun Jatim",
         "url_berita": "https://surabaya.kompas.com/read/2025/05/14/141657778/kronologi-siswa-sma-taruna-nala-malang-jadi-korban-kekerasan-seniornya",
-        "id": 8
+        "id": 12
     },
     {
         "tanggal": "2025-04-28",
@@ -354,7 +438,21 @@ window.BULLY_DATA = {
         "kronologi": "Mahasiswa Fakultas Ekonomi dan Bisnis berinisial PWK meninggal dunia setelah berbulan-bulan sakit parah diduga akibat kekerasan fisik saat diksar organisasi mahasiswa.",
         "sumber": "Kompas.id",
         "url_berita": "https://www.kompas.id/artikel/kekerasan-di-lingkungan-pendidikan-tinggi-kisah-duka-dari-masa-ke-masa",
-        "id": 9
+        "id": 13
+    },
+    {
+        "tanggal": "2025-04-18",
+        "lokasi": "SD Negeri di Samarinda Ulu",
+        "kabupaten": "Samarinda",
+        "provinsi": "Kalimantan Timur",
+        "jenjang": "SD",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "Diselesaikan Disdik Samarinda & Komisi PPA",
+        "kronologi": "Murid kelas 4 SD ditendang hingga mengalami lebam di bagian paha oleh teman sebayanya di lorong toilet sekolah.",
+        "sumber": "Kaltim Post",
+        "url_berita": "https://www.google.com/search?q=kasus+perundungan+murid+sd+samarinda",
+        "id": 14
     },
     {
         "tanggal": "2025-02-18",
@@ -368,10 +466,10 @@ window.BULLY_DATA = {
         "kronologi": "Santri remaja meninggal dunia akibat perundungan fisik oleh rekan sesama santri di asrama, menjadi sorotan evaluasi SOP penanganan kekerasan pesantren Kemenag.",
         "sumber": "Tribun Lombok",
         "url_berita": "https://lombok.tribunnews.com/news/106385/dalam-rentang-20252026-3-santri-di-lombok-tengah-tewas-akibat-perundungan-di-ponpes",
-        "id": 10
+        "id": 15
     },
     {
-        "id": 11,
+        "id": 16,
         "tanggal": "2024-10-02",
         "lokasi": "Universitas Udayana (Unud)",
         "kabupaten": "Badung",
@@ -385,7 +483,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+perundungan+satgas+ppks+unud+bali"
     },
     {
-        "id": 12,
+        "id": 17,
         "tanggal": "2024-09-17",
         "lokasi": "Institut Pemerintahan Dalam Negeri (IPDN)",
         "kabupaten": "Sumedang",
@@ -399,7 +497,21 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=pemecatan+praja+ipdn+kasus+kekerasan"
     },
     {
-        "id": 13,
+        "tanggal": "2024-09-15",
+        "lokasi": "SMP Negeri di Kota Denpasar",
+        "kabupaten": "Denpasar",
+        "provinsi": "Bali",
+        "jenjang": "SMP",
+        "kategori": "Verbal & Relasional",
+        "korban": 1,
+        "status_hukum": "Mediasi Disdikpora Denpasar & KPAD Bali",
+        "kronologi": "Siswi SMP mengalami penolakan sosial ekstrem dan pengucilan dari seluruh anggota kelas selama berbulan-bulan hingga menolak masuk sekolah.",
+        "sumber": "NusaBali / Detik Bali",
+        "url_berita": "https://www.google.com/search?q=kasus+perundungan+siswa+smp+denpasar+bali",
+        "id": 18
+    },
+    {
+        "id": 19,
         "tanggal": "2024-09-04",
         "lokasi": "Universitas Negeri Gorontalo (UNG)",
         "kabupaten": "Gorontalo",
@@ -413,7 +525,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+ospek+ung+gorontalo+perundungan"
     },
     {
-        "id": 14,
+        "id": 20,
         "tanggal": "2024-08-30",
         "lokasi": "SMP Negeri di Kota Balikpapan",
         "kabupaten": "Balikpapan",
@@ -427,7 +539,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=video+viral+bullying+smp+balikpapan"
     },
     {
-        "id": 15,
+        "id": 21,
         "tanggal": "2024-08-20",
         "lokasi": "Pondok Pesantren Husnul Khotimah",
         "kabupaten": "Kuningan",
@@ -441,7 +553,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+santri+kuningan+husnul+khotimah+meninggal"
     },
     {
-        "id": 16,
+        "id": 22,
         "tanggal": "2024-08-12",
         "lokasi": "Program PPDS Anestesi Undip / RSUP Kariadi",
         "kabupaten": "Semarang",
@@ -455,7 +567,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+ppds+undip+anestesi+kariadi"
     },
     {
-        "id": 17,
+        "id": 23,
         "tanggal": "2024-07-29",
         "lokasi": "SMP Negeri 1 Sukabumi",
         "kabupaten": "Sukabumi",
@@ -469,7 +581,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+penganiayaan+siswa+smp+sukabumi+kakak+kelas"
     },
     {
-        "id": 18,
+        "id": 24,
         "tanggal": "2024-06-08",
         "lokasi": "SMP Negeri 1 Sukagumiwang",
         "kabupaten": "Indramayu",
@@ -483,7 +595,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+bullying+smp+indramayu+video+viral"
     },
     {
-        "id": 19,
+        "id": 25,
         "tanggal": "2024-05-20",
         "lokasi": "SD Negeri di Duren Sawit",
         "kabupaten": "Jakarta Timur",
@@ -497,7 +609,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+kekerasan+siswa+sd+duren+sawit+mata"
     },
     {
-        "id": 20,
+        "id": 26,
         "tanggal": "2024-05-18",
         "lokasi": "SMA Negeri di Kota Depok",
         "kabupaten": "Depok",
@@ -511,7 +623,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+cyberbullying+siswi+sma+depok+akun+palsu"
     },
     {
-        "id": 21,
+        "id": 27,
         "tanggal": "2024-05-03",
         "lokasi": "Sekolah Tinggi Ilmu Pelayaran (STIP)",
         "kabupaten": "Jakarta Utara",
@@ -525,7 +637,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+taruna+stip+jakarta+utara+meninggal"
     },
     {
-        "id": 22,
+        "id": 28,
         "tanggal": "2024-04-18",
         "lokasi": "Pondok Pesantren Tartibul Lisan",
         "kabupaten": "Jambi",
@@ -539,7 +651,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=santri+jambi+dianiaya+senior+tartibul+lisan"
     },
     {
-        "id": 23,
+        "id": 29,
         "tanggal": "2024-04-02",
         "lokasi": "SMA Negeri 70 Jakarta",
         "kabupaten": "Jakarta Selatan",
@@ -553,7 +665,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+intimidasi+senior+sma+jakarta+selatan"
     },
     {
-        "id": 24,
+        "id": 30,
         "tanggal": "2024-03-24",
         "lokasi": "SMK Negeri 2 Palembang",
         "kabupaten": "Palembang",
@@ -567,7 +679,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=tawuran+smk+palembang+pelajar+diamankan"
     },
     {
-        "id": 25,
+        "id": 31,
         "tanggal": "2024-03-08",
         "lokasi": "SMK Negeri 1 Gorontalo",
         "kabupaten": "Gorontalo",
@@ -581,7 +693,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+perundungan+smk+gorontalo"
     },
     {
-        "id": 26,
+        "id": 32,
         "tanggal": "2024-02-23",
         "lokasi": "Pondok Pesantren Al-Hanifiyyah Mojo",
         "kabupaten": "Kediri",
@@ -595,7 +707,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+santri+kediri+mojo+banyuwangi"
     },
     {
-        "id": 27,
+        "id": 33,
         "tanggal": "2024-02-19",
         "lokasi": "SMA Binus School Serpong",
         "kabupaten": "Tangerang Selatan",
@@ -609,7 +721,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+binus+school+serpong+geng+tai"
     },
     {
-        "id": 28,
+        "id": 34,
         "tanggal": "2024-02-05",
         "lokasi": "Politeknik Ilmu Pelayaran (PIP) Semarang",
         "kabupaten": "Semarang",
@@ -623,7 +735,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+penganiayaan+taruna+pip+semarang"
     },
     {
-        "id": 29,
+        "id": 35,
         "tanggal": "2024-01-28",
         "lokasi": "SMK Negeri di Kabupaten Cilacap",
         "kabupaten": "Cilacap",
@@ -637,7 +749,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+pemerasan+smk+cilacap+penganiayaan"
     },
     {
-        "id": 30,
+        "id": 36,
         "tanggal": "2024-01-15",
         "lokasi": "SMA Negeri 1 Stabat",
         "kabupaten": "Langkat",
@@ -651,7 +763,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+bullying+sma+stabat+langkat+jilbab"
     },
     {
-        "id": 31,
+        "id": 37,
         "tanggal": "2024-01-08",
         "lokasi": "Pondok Pesantren di Kabupaten Blitar",
         "kabupaten": "Blitar",
@@ -665,7 +777,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=santri+blitar+meninggal+dilempar+kayu+berpaku"
     },
     {
-        "id": 32,
+        "id": 38,
         "tanggal": "2023-12-14",
         "lokasi": "Pondok Pesantren di Demak",
         "kabupaten": "Demak",
@@ -679,7 +791,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=santri+demak+tewas+dipukul+senior+pesantren"
     },
     {
-        "id": 33,
+        "id": 39,
         "tanggal": "2023-11-20",
         "lokasi": "SD Negeri 06 Pesanggrahan",
         "kabupaten": "Jakarta Selatan",
@@ -693,7 +805,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+bully+sd+pesanggrahan+jakarta+selatan"
     },
     {
-        "id": 34,
+        "id": 40,
         "tanggal": "2023-11-15",
         "lokasi": "SD Negeri di Tambun Selatan",
         "kabupaten": "Bekasi",
@@ -707,7 +819,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=siswa+sd+bekasi+kaki+diamputasi+diselengkat"
     },
     {
-        "id": 35,
+        "id": 41,
         "tanggal": "2023-11-01",
         "lokasi": "SMA Negeri 1 Geger",
         "kabupaten": "Madiun",
@@ -721,7 +833,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+pengeroyokan+pelajar+sma+madiun"
     },
     {
-        "id": 36,
+        "id": 42,
         "tanggal": "2023-10-09",
         "lokasi": "SD Negeri 01 Muktiharjo Kidul",
         "kabupaten": "Semarang",
@@ -735,7 +847,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+kekerasan+sd+semarang+muktiharjo"
     },
     {
-        "id": 37,
+        "id": 43,
         "tanggal": "2023-09-26",
         "lokasi": "SMP Negeri 2 Cimanggu",
         "kabupaten": "Cilacap",
@@ -749,7 +861,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+bully+smp+cimanggu+cilacap"
     },
     {
-        "id": 38,
+        "id": 44,
         "tanggal": "2023-09-15",
         "lokasi": "SD Negeri di Menganti",
         "kabupaten": "Gresik",
@@ -763,6 +875,20 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=siswi+sd+gresik+buta+dicolok+tusuk+bakso"
     },
     {
+        "tanggal": "2023-08-18",
+        "lokasi": "SMA Negeri 1 Gowa",
+        "kabupaten": "Gowa",
+        "provinsi": "Sulawesi Selatan",
+        "jenjang": "SMA",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "Mediasi Polres Gowa & Sanksi Sekolah",
+        "kronologi": "Aksi adu fisik antarsiswa di ruang kelas yang dipicu saling ejek di media sosial hingga satu siswa mengalami luka memar di wajah.",
+        "sumber": "Tribun Timur",
+        "url_berita": "https://www.google.com/search?q=kasus+perkelahian+siswa+sma+gowa",
+        "id": 45
+    },
+    {
         "tanggal": "2023-08-11",
         "lokasi": "SMA Negeri 1 Banjarmasin",
         "kabupaten": "Banjarmasin",
@@ -774,10 +900,10 @@ window.BULLY_DATA = {
         "kronologi": "Siswa SMA berinisial ARR (15) menusuk teman sekolahnya di dalam ruang kelas menggunakan senjata tajam akibat sakit hati terus-menerus dirundung.",
         "sumber": "Banjarmasin Post / Antara",
         "url_berita": "https://www.google.com/search?q=siswa+sma+banjarmasin+tusuk+teman+karena+dibully",
-        "id": 39
+        "id": 46
     },
     {
-        "id": 40,
+        "id": 47,
         "tanggal": "2023-06-27",
         "lokasi": "SMP Negeri di Temanggung",
         "kabupaten": "Temanggung",
@@ -802,7 +928,7 @@ window.BULLY_DATA = {
         "kronologi": "Siswi SMP mengalami depresi berat dan menolak sekolah setelah fotonya diedit tidak senonoh dan disebarkan di media sosial WhatsApp oleh teman sekelas.",
         "sumber": "Radar Bogor",
         "url_berita": "https://www.google.com/search?q=kasus+cyberbullying+smp+bojonggede+bogor",
-        "id": 41
+        "id": 48
     },
     {
         "tanggal": "2023-02-14",
@@ -816,7 +942,7 @@ window.BULLY_DATA = {
         "kronologi": "Taruna muda berinisial MRFA (19) meninggal dunia setelah dipukul di bagian perut di kamar mandi kampus dengan alasan pembinaan fisik.",
         "sumber": "Jawa Pos / Kompas.com",
         "url_berita": "https://www.google.com/search?q=taruna+poltekpel+surabaya+tewas+dianiaya+senior",
-        "id": 42
+        "id": 49
     },
     {
         "tanggal": "2022-11-28",
@@ -830,7 +956,21 @@ window.BULLY_DATA = {
         "kronologi": "Aksi tawuran dan intimidasi antarkelompok siswa SMK yang membawa senjata tajam untuk memperebutkan wilayah tongkrongan.",
         "sumber": "Detikcom",
         "url_berita": "https://www.google.com/search?q=tawuran+smk+cikarang+barat+bekasi",
-        "id": 43
+        "id": 50
+    },
+    {
+        "tanggal": "2022-11-11",
+        "lokasi": "SMP Baiturrahman Bandung",
+        "kabupaten": "Bandung",
+        "provinsi": "Jawa Barat",
+        "jenjang": "SMP",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "Diselidiki Polsek Ujungberung & Disdik Kota Bandung",
+        "kronologi": "Siswa dipakaikan helm lalu kepalanya ditendang berkali-kali oleh temannya di dalam ruang kelas hingga jatuh pingsan ke lantai.",
+        "sumber": "Viral X (Twitter) & Detik Jabar",
+        "url_berita": "https://www.google.com/search?q=kasus+smp+baiturrahman+bandung+helm+ditendang",
+        "id": 51
     },
     {
         "tanggal": "2022-09-05",
@@ -844,7 +984,7 @@ window.BULLY_DATA = {
         "kronologi": "Santri kelas 5 berinisial AM (17) asal Palembang meninggal dunia usai dianiaya dua senior saat kegiatan perkemahan Kamis-Jumat.",
         "sumber": "Kompas.com / Detik Jatim",
         "url_berita": "https://www.google.com/search?q=kasus+santri+gontor+ponorogo+meninggal+dianiaya",
-        "id": 44
+        "id": 52
     },
     {
         "tanggal": "2022-08-18",
@@ -858,7 +998,7 @@ window.BULLY_DATA = {
         "kronologi": "Siswa SMP dipasangi helm lalu ditendang kepalanya berulang kali oleh teman sekelasnya hingga jatuh pingsan di dalam ruang kelas saat jam kosong.",
         "sumber": "Viral X (Twitter) & IG",
         "url_berita": "https://www.google.com/search?q=kasus+smp+baiturrahman+bandung+tendang+helm",
-        "id": 45
+        "id": 53
     },
     {
         "tanggal": "2022-07-22",
@@ -872,7 +1012,7 @@ window.BULLY_DATA = {
         "kronologi": "Bocah SD berinisial FH (11) meninggal dunia akibat depresi berat dan penyakit komplikasi setelah dipaksa melakukan hal tak senonoh dan direkam oleh teman sebayanya.",
         "sumber": "Kompas.com / CNN Indonesia",
         "url_berita": "https://www.google.com/search?q=kasus+bocah+sd+tasikmalaya+meninggal+dibully",
-        "id": 46
+        "id": 54
     },
     {
         "tanggal": "2022-06-21",
@@ -886,7 +1026,7 @@ window.BULLY_DATA = {
         "kronologi": "Siswa MTs berinisial BT (13) meninggal dunia usai dipukuli teman sekelasnya di musala sekolah dengan mata ditutup kain.",
         "sumber": "Kompas.com / Tribun Manado",
         "url_berita": "https://www.google.com/search?q=siswa+mts+kotamobagu+meninggal+dikeroyok",
-        "id": 47
+        "id": 55
     },
     {
         "tanggal": "2021-10-24",
@@ -900,7 +1040,21 @@ window.BULLY_DATA = {
         "kronologi": "Mahasiswa GE (21) meninggal dunia saat mengikuti Diklatsar Resimen Mahasiswa (Menwa) akibat kekerasan fisik dan pemukulan helm oleh pelatih.",
         "sumber": "Detik Jateng / Tempo.co",
         "url_berita": "https://www.google.com/search?q=kasus+menwa+uns+solo+ge+meninggal",
-        "id": 48
+        "id": 56
+    },
+    {
+        "tanggal": "2021-08-27",
+        "lokasi": "Komisi Penyiaran Indonesia (KPI) Pusat",
+        "kabupaten": "Jakarta Pusat",
+        "provinsi": "DKI Jakarta",
+        "jenjang": "Instansi",
+        "kategori": "Pelecehan & Perundungan Kerja",
+        "korban": 1,
+        "status_hukum": "Penyelidikan Komnas HAM & Polres Metro Jakpus",
+        "kronologi": "Seorang pegawai pria berinisial MS dirundung dan dilecehkan secara seksual oleh rekan-rekan sekantornya selama bertahun-tahun di lingkungan kerja resmi.",
+        "sumber": "Viral X (Surat Terbuka) & Tempo.co",
+        "url_berita": "https://www.google.com/search?q=kasus+pelecehan+perundungan+kpi+pusat+surat+terbuka",
+        "id": 57
     },
     {
         "tanggal": "2021-03-12",
@@ -914,7 +1068,21 @@ window.BULLY_DATA = {
         "kronologi": "Taruna yunior berinisial AR (19) dianiaya senior di barak asrama hingga meninggal dunia hanya karena tidak mengenakan helm saat masuk kampus.",
         "sumber": "Detik Sulsel",
         "url_berita": "https://www.google.com/search?q=kasus+taruna+atkp+makassar+meninggal+dianiaya+senior",
-        "id": 49
+        "id": 58
+    },
+    {
+        "tanggal": "2021-03-01",
+        "lokasi": "Universitas Sriwijaya (Unsri) Indralaya",
+        "kabupaten": "Ogan Ilir",
+        "provinsi": "Sumatera Selatan",
+        "jenjang": "Perguruan Tinggi",
+        "kategori": "Pelecehan & Relasional",
+        "korban": 3,
+        "status_hukum": "Dosen Divonis Penjara PN Palembang",
+        "kronologi": "Dugaan pelecehan seksual dan perundungan kekuasaan oleh oknum dosen pembimbing skripsi terhadap sejumlah mahasiswi.",
+        "sumber": "Antara Sumsel / Detikcom",
+        "url_berita": "https://www.google.com/search?q=kasus+dosen+unsri+lecehkan+mahasiswi+skripsi",
+        "id": 59
     },
     {
         "tanggal": "2020-02-12",
@@ -928,7 +1096,7 @@ window.BULLY_DATA = {
         "kronologi": "Siswi disabilitas berinisial CA (16) dianiaya dan ditendang berulang kali oleh tiga siswa laki-laki di dalam ruang kelas hingga videonya viral di media sosial.",
         "sumber": "Viral Sosmed (Twitter) / Kompas.com",
         "url_berita": "https://www.google.com/search?q=kasus+siswi+smp+purworejo+dibully+ditendang+tiga+siswa",
-        "id": 50
+        "id": 60
     },
     {
         "tanggal": "2020-01-24",
@@ -942,7 +1110,7 @@ window.BULLY_DATA = {
         "kronologi": "Siswa berinisial MS (13) mengalami cedera parah pada jari tengah tangan kanannya hingga harus diamputasi akibat dibanting dan dihimpit teman-temannya.",
         "sumber": "Detik Jatim / Kompas.com",
         "url_berita": "https://www.google.com/search?q=kasus+smpn+16+malang+jari+amputasi",
-        "id": 51
+        "id": 61
     },
     {
         "tanggal": "2020-01-14",
@@ -956,7 +1124,21 @@ window.BULLY_DATA = {
         "kronologi": "Siswi berinisial SN (14) meninggal dunia setelah nekat melompat dari lantai 4 gedung sekolah, diduga akibat tekanan psikologis perundungan berkelanjutan.",
         "sumber": "Kompas.com / Detikcom",
         "url_berita": "https://www.google.com/search?q=siswi+smpn+147+ciracas+lompat+meninggal",
-        "id": 52
+        "id": 62
+    },
+    {
+        "tanggal": "2019-11-28",
+        "lokasi": "SMA Negeri di Jakarta Barat",
+        "kabupaten": "Jakarta Barat",
+        "provinsi": "DKI Jakarta",
+        "jenjang": "SMA",
+        "kategori": "Geng / Hazing",
+        "korban": 2,
+        "status_hukum": "Sanksi Drop Out Sekolah & Polsek Kebon Jeruk",
+        "kronologi": "Perekrutan anggota geng sekolah dengan cara menganiaya fisik calon anggota yunior di luar lingkungan sekolah.",
+        "sumber": "Kompas.com",
+        "url_berita": "https://www.google.com/search?q=geng+sekolah+sma+jakarta+barat+aniaya+yunior",
+        "id": 63
     },
     {
         "tanggal": "2019-07-13",
@@ -970,7 +1152,7 @@ window.BULLY_DATA = {
         "kronologi": "Dua siswa baru berinisial DBW (14) dan WJ (14) meninggal dunia setelah menerima kekerasan fisik berlebihan saat masa orientasi orientasi sekolah (MOS) semi-militer.",
         "sumber": "Kompas.com / Antaranews",
         "url_berita": "https://www.google.com/search?q=kasus+sma+taruna+indonesia+palembang+mos+tewas",
-        "id": 53
+        "id": 64
     },
     {
         "tanggal": "2019-04-06",
@@ -984,7 +1166,7 @@ window.BULLY_DATA = {
         "kronologi": "Kasus perselisihan antarpelajar yang melibatkan siswi berinisial AY (14) hingga mencuatkan tagar JusticeForAudrey yang viral secara nasional dan global.",
         "sumber": "Viral X (Twitter) & Media Pers",
         "url_berita": "https://www.google.com/search?q=kasus+audrey+pontianak+justiceforaudrey",
-        "id": 54
+        "id": 65
     },
     {
         "tanggal": "2018-10-31",
@@ -998,7 +1180,7 @@ window.BULLY_DATA = {
         "kronologi": "Siswi SMA dirundung secara masif melalui grup LINE dan Instagram oleh teman seangkatan hingga mengalami trauma sosial berat.",
         "sumber": "Tribun Jabar",
         "url_berita": "https://www.google.com/search?q=kasus+cyberbullying+pelajar+sma+bandung",
-        "id": 55
+        "id": 66
     },
     {
         "tanggal": "2018-09-01",
@@ -1012,7 +1194,21 @@ window.BULLY_DATA = {
         "kronologi": "Siswa laki-laki dikucilkan dan diperas uang sakunya setiap hari oleh kelompok senior di kantin sekolah.",
         "sumber": "Kompas.com",
         "url_berita": "https://www.google.com/search?q=kasus+pemerasan+siswa+smp+jakarta+selatan",
-        "id": 56
+        "id": 67
+    },
+    {
+        "tanggal": "2017-08-22",
+        "lokasi": "SMP Negeri 1 Bojonegoro",
+        "kabupaten": "Bojonegoro",
+        "provinsi": "Jawa Timur",
+        "jenjang": "SMP",
+        "kategori": "Verbal & Relasional",
+        "korban": 1,
+        "status_hukum": "Mediasi Disdik Bojonegoro",
+        "kronologi": "Siswa dikucilkan dan diejek oleh teman-temannya karena kondisi ekonomi keluarga hingga menolak datang ke sekolah.",
+        "sumber": "Radar Bojonegoro",
+        "url_berita": "https://www.google.com/search?q=kasus+perundungan+siswa+smp+bojonegoro",
+        "id": 68
     },
     {
         "tanggal": "2017-07-16",
@@ -1026,7 +1222,7 @@ window.BULLY_DATA = {
         "kronologi": "Mahasiswa berkebutuhan khusus (autisme) berinisial MF diolok-olok, ditarik ranselnya, dan dilempari tempat sampah di lorong kampus hingga videonya viral di media sosial.",
         "sumber": "Viral Sosmed (Instagram/Twitter) / Kompas.com",
         "url_berita": "https://www.google.com/search?q=kasus+bullying+gunadarma+mahasiswa+autis+depok",
-        "id": 57
+        "id": 69
     },
     {
         "tanggal": "2017-07-14",
@@ -1040,7 +1236,7 @@ window.BULLY_DATA = {
         "kronologi": "Siswi SMP berinisial SW dianiaya, dipaksa mencium tangan, dan bersujud oleh sekelompok siswi dan siswa SMP lain di lantai atas pusat perbelanjaan.",
         "sumber": "Viral Sosmed (Instagram/FB) / Detikcom",
         "url_berita": "https://www.google.com/search?q=kasus+bullying+thamrin+city+siswi+smp+sujud",
-        "id": 58
+        "id": 70
     },
     {
         "tanggal": "2017-05-18",
@@ -1054,7 +1250,7 @@ window.BULLY_DATA = {
         "kronologi": "Taruna tingkat II berinisial MA (20) meninggal dunia akibat gagal napas usai dianiaya dan dipukul oleh para taruna tingkat III di gudang flat Akpol.",
         "sumber": "Kompas.com / Detikcom",
         "url_berita": "https://www.google.com/search?q=kasus+taruna+akpol+adam+tewas+dianiaya+senior",
-        "id": 59
+        "id": 71
     },
     {
         "tanggal": "2017-01-20",
@@ -1068,7 +1264,7 @@ window.BULLY_DATA = {
         "kronologi": "Tiga mahasiswa baru UII Yogyakarta meninggal dunia akibat kekerasan fisik, pemukulan rotan, dan siksaan fisik saat pendidikan dasar pecinta alam di lereng Gunung Lawu.",
         "sumber": "Tempo.co / Kompas.com",
         "url_berita": "https://www.google.com/search?q=kasus+diksar+mapala+uii+gunung+lawu+meninggal",
-        "id": 60
+        "id": 72
     },
     {
         "tanggal": "2016-10-25",
@@ -1082,7 +1278,7 @@ window.BULLY_DATA = {
         "kronologi": "Aksi kekerasan dan penghadangan bersenjata tajam antarkelompok pelajar SMK di jalur pantura yang menewaskan satu pelajar yunior.",
         "sumber": "Radar Karawang",
         "url_berita": "https://www.google.com/search?q=tawuran+smk+karawang+korban+pelajar",
-        "id": 61
+        "id": 73
     },
     {
         "tanggal": "2016-09-18",
@@ -1096,7 +1292,7 @@ window.BULLY_DATA = {
         "kronologi": "Siswa kelas 2 SD berinisial NA (8) meninggal dunia setelah dipukul dan ditendang di bagian dada oleh teman sekelasnya saat lomba mewarnai.",
         "sumber": "Detikcom / Tempo.co",
         "url_berita": "https://www.google.com/search?q=siswa+sd+kebayoran+lama+tewas+dipukul+teman",
-        "id": 62
+        "id": 74
     }
 ]
 };
