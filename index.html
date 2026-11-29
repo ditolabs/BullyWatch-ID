@@ -13,7 +13,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="data.js?v=20261129_v7_fixed"></script>
+<script src="data.js?v=20261129_v8_viral_source"></script>
 <style>
 /* ── TALMO ARCHITECTURE STUDIO SYSTEM (DARK GRAPHITE & TACTICAL BLUEPRINT) ── */
 :root {
@@ -686,6 +686,12 @@ function applyFilters() {
     if (jenjang && c.jenjang !== jenjang) return false;
     if (kategori && c.kategori !== kategori) return false;
     if (prov && c.provinsi !== prov) return false;
+    if (sumberType) {
+      const s = String(c.sumber || '').toLowerCase();
+      if (sumberType === 'x' && !(s.includes('x') || s.includes('twitter'))) return false;
+      if (sumberType === 'sosmed' && !(s.includes('instagram') || s.includes('tiktok') || s.includes('sosmed') || s.includes('warga'))) return false;
+      if (sumberType === 'pers' && (s.includes('x') || s.includes('twitter') || s.includes('instagram') || s.includes('tiktok') || s.includes('sosmed'))) return false;
+    }
     return true;
   });
 
@@ -702,6 +708,7 @@ function resetFilters() {
   document.getElementById('filterJenjang').value = '';
   document.getElementById('filterKategori').value = '';
   document.getElementById('filterProvinsi').value = '';
+  if (document.getElementById('filterSumber')) document.getElementById('filterSumber').value = '';
   applyFilters();
 }
 
@@ -760,9 +767,12 @@ function renderList() {
     container.innerHTML = filteredList.map(c => `
       <div class="case-card">
         <div>
-          <div class="case-top">
-            <span class="badge-jenjang">${c.jenjang}</span>
-            <span class="badge-kategori">${c.kategori}</span>
+          <div class="case-top" style="display:flex; justify-content:space-between; align-items:center;">
+            <div>
+              <span class="badge-jenjang">${c.jenjang}</span>
+              <span class="badge-kategori">${c.kategori}</span>
+            </div>
+            <div>${getSourceBadge(c.sumber)}</div>
           </div>
           <div class="case-title">${c.lokasi}</div>
           <div class="case-geo">📍 ${c.kabupaten}, ${c.provinsi} · 📅 ${c.tanggal}</div>
@@ -785,11 +795,11 @@ function renderList() {
             <tr>
               <th style="padding:12px 16px;">TANGGAL</th>
               <th style="padding:12px 16px;">LOKASI / INSTITUSI</th>
+              <th style="padding:12px 16px;">SUMBER / VIRAL</th>
               <th style="padding:12px 16px;">WILAYAH</th>
               <th style="padding:12px 16px;">JENJANG</th>
               <th style="padding:12px 16px;">KORBAN</th>
               <th style="padding:12px 16px;">STATUS HUKUM</th>
-              <th style="padding:12px 16px;">SUMBER</th>
             </tr>
           </thead>
           <tbody>

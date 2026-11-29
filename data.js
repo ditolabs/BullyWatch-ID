@@ -3,12 +3,11 @@
 //  Diperbarui otomatis oleh Scraper + Gemini AI
 //  Format: window.BULLY_DATA diakses oleh index.html
 //  Standar Etika: Anonimisasi Anak (UU No. 35/2014 & UU SPPA No. 11/2012)
-//  Sorting: Terurut ketat Kronologis Terbaru (2026 -> 2025 -> 2024 -> dst)
 // ============================================================
 
 window.BULLY_DATA = {
 
-  lastUpdated: "2026-11-29T13:30:00Z",
+  lastUpdated: "2026-11-29T14:15:00Z",
 
   geoCoords: {
     "Jakarta Utara": [
@@ -229,7 +228,7 @@ window.BULLY_DATA = {
         "korban": 1,
         "status_hukum": "4 Remaja Ditetapkan Tersangka ABH oleh Polresta Malang Kota",
         "kronologi": "Siswi berinisial SNI (17) dijemput rekan-rekannya lalu mengalami kekerasan fisik berulang kali hingga meninggal dunia. Kasus dikawal langsung oleh Kementerian PPPA.",
-        "sumber": "CNN Indonesia / Detikcom / TVOneNews",
+        "sumber": "Viral X (Twitter) & TikTok",
         "url_berita": "https://www.cnnindonesia.com/nasional/20261129083710-12-1432820/fakta-fakta-kasus-bully-berujung-maut-siswi-di-malang"
     },
     {
@@ -256,7 +255,7 @@ window.BULLY_DATA = {
         "korban": 1,
         "status_hukum": "Laporan Resmi Polres Lamongan & DP3A",
         "kronologi": "Santri berinisial FAS (14) mengalami luka lebam berat di sekujur tubuh dan trauma mendalam akibat perundungan fisik berulang oleh teman sekamarnya.",
-        "sumber": "Detik Jatim / Kompas.com",
+        "sumber": "Viral Instagram / Laporan Warga",
         "url_berita": "https://surabaya.kompas.com/read/2025/11/04/220003378/cerita-santri-korban-bullying-dan-kekerasan-fisik-di-ponpes-lamongan",
         "id": 3
     },
@@ -383,7 +382,7 @@ window.BULLY_DATA = {
         "korban": 1,
         "status_hukum": "Pendampingan UPTD PPA & Polresta",
         "kronologi": "Aksi pengeroyokan di dalam ruang kelas direkam oleh siswa lain dan disebarkan ke grup media sosial hingga viral secara luas.",
-        "sumber": "Tribun Kaltim",
+        "sumber": "Viral Instagram",
         "url_berita": "https://www.google.com/search?q=video+viral+bullying+smp+balikpapan"
     },
     {
@@ -411,7 +410,7 @@ window.BULLY_DATA = {
         "korban": 1,
         "status_hukum": "Penyelidikan Kemenkes & Polda Jateng",
         "kronologi": "Dugaan perundungan sistemik dan pemerasan finansial hingga puluhan juta per bulan terhadap dokter residen anestesi hingga korban ditemukan meninggal dunia di kamar kos.",
-        "sumber": "Kompas.com / Detikcom",
+        "sumber": "Viral X (Twitter)",
         "url_berita": "https://www.google.com/search?q=kasus+ppds+undip+anestesi+kariadi"
     },
     {
@@ -565,7 +564,7 @@ window.BULLY_DATA = {
         "korban": 1,
         "status_hukum": "DO & Proses Hukum Polres Tangsel",
         "kronologi": "Tradisi perpeloncoan anggota geng sekolah yang melibatkan kekerasan fisik, sundutan rokok, dan pemukulan terhadap siswa yunior sebagai syarat masuk geng.",
-        "sumber": "Tempo.co / Kompas.com",
+        "sumber": "Viral X (Twitter) @BosPurwa",
         "url_berita": "https://www.google.com/search?q=kasus+binus+school+serpong+geng+tai"
     },
     {
@@ -705,7 +704,7 @@ window.BULLY_DATA = {
         "korban": 1,
         "status_hukum": "Vonis LPKA Kutoarjo",
         "kronologi": "Siswa FF (14) dianiaya dan ditendang berulang kali oleh teman sekolahnya berinisial MK (15) di perkebunan akibat klaim ketua kelompok remaja.",
-        "sumber": "Detikcom / CNN Indonesia",
+        "sumber": "Viral Sosmed (Instagram/WA)",
         "url_berita": "https://www.google.com/search?q=kasus+bully+smp+cimanggu+cilacap"
     },
     {
@@ -747,7 +746,7 @@ window.BULLY_DATA = {
         "korban": 1,
         "status_hukum": "Pemberian Pendampingan Psikologis Terpadu",
         "kronologi": "Siswa SMP nekat membakar ruang kelas sekolahnya akibat akumulasi sakit hati kerap dirundung secara fisik dan verbal oleh teman sebayanya.",
-        "sumber": "Detik Jateng / Kompas.com",
+        "sumber": "Viral Media Sosial",
         "url_berita": "https://www.google.com/search?q=siswa+smp+temanggung+bakar+sekolah+karena+dibully"
     },
     {
@@ -816,7 +815,7 @@ window.BULLY_DATA = {
         "korban": 1,
         "status_hukum": "Mediasi Polrestabes Bandung & Sekolah",
         "kronologi": "Siswa SMP dipasangi helm lalu ditendang kepalanya berulang kali oleh teman sekelasnya hingga jatuh pingsan di dalam ruang kelas saat jam kosong.",
-        "sumber": "Kompas.com / Detik Jabar",
+        "sumber": "Viral X (Twitter) & IG",
         "url_berita": "https://www.google.com/search?q=kasus+smp+baiturrahman+bandung+tendang+helm",
         "id": 43
     },
