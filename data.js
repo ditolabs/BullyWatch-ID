@@ -1,13 +1,13 @@
 // ============================================================
 //  BullyWatch ID — Database Kasus Perundungan & Kekerasan Terbuka
-//  Diperbarui otomatis oleh GitHub Actions + Gemini AI
+//  Diperbarui otomatis oleh Scraper + Gemini AI
 //  Format: window.BULLY_DATA diakses oleh index.html
 //  Standar Etika: Anonimisasi Anak (UU No. 35/2014 & UU SPPA No. 11/2012)
 // ============================================================
 
 window.BULLY_DATA = {
 
-  lastUpdated: "2026-11-29T13:00:00Z",
+  lastUpdated: "2026-11-29T13:05:01Z",
 
   geoCoords: {
     "Jakarta Utara": [
@@ -183,6 +183,20 @@ window.BULLY_DATA = {
   cases: [
     {
         "id": 1,
+        "tanggal": "2026-11-27",
+        "lokasi": "SMAN 7 Malang / Rumah Rekan",
+        "kabupaten": "Malang",
+        "provinsi": "Jawa Timur",
+        "jenjang": "SMA",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "4 Remaja Ditetapkan Tersangka ABH oleh Polresta Malang Kota",
+        "kronologi": "Siswi berinisial SNI (17) dijemput rekan-rekannya lalu mengalami kekerasan fisik berulang kali hingga meninggal dunia. Kasus dikawal langsung oleh Kementerian PPPA.",
+        "sumber": "CNN Indonesia / Detikcom / TVOneNews",
+        "url_berita": "https://www.cnnindonesia.com/nasional/20261129083710-12-1432820/fakta-fakta-kasus-bully-berujung-maut-siswi-di-malang"
+    },
+    {
+        "id": 2,
         "tanggal": "2024-08-12",
         "lokasi": "Program PPDS Anestesi Undip / RSUP Kariadi",
         "kabupaten": "Semarang",
@@ -196,7 +210,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+ppds+undip+anestesi+kariadi"
     },
     {
-        "id": 2,
+        "id": 3,
         "tanggal": "2024-05-03",
         "lokasi": "Sekolah Tinggi Ilmu Pelayaran (STIP)",
         "kabupaten": "Jakarta Utara",
@@ -210,7 +224,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+taruna+stip+jakarta+utara+meninggal"
     },
     {
-        "id": 3,
+        "id": 4,
         "tanggal": "2024-02-23",
         "lokasi": "Pondok Pesantren Al-Hanifiyyah Mojo",
         "kabupaten": "Kediri",
@@ -224,7 +238,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+santri+kediri+mojo+banyuwangi"
     },
     {
-        "id": 4,
+        "id": 5,
         "tanggal": "2023-09-26",
         "lokasi": "SMP Negeri 2 Cimanggu",
         "kabupaten": "Cilacap",
@@ -238,7 +252,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+bully+smp+cimanggu+cilacap"
     },
     {
-        "id": 5,
+        "id": 6,
         "tanggal": "2024-02-19",
         "lokasi": "SMA Binus School Serpong",
         "kabupaten": "Tangerang Selatan",
@@ -252,7 +266,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+binus+school+serpong+geng+tai"
     },
     {
-        "id": 6,
+        "id": 7,
         "tanggal": "2023-11-20",
         "lokasi": "SD Negeri 06 Pesanggrahan",
         "kabupaten": "Jakarta Selatan",
@@ -266,7 +280,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+bully+sd+pesanggrahan+jakarta+selatan"
     },
     {
-        "id": 7,
+        "id": 8,
         "tanggal": "2024-03-08",
         "lokasi": "SMK Negeri 1 Gorontalo",
         "kabupaten": "Gorontalo",
@@ -280,7 +294,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+perundungan+smk+gorontalo"
     },
     {
-        "id": 8,
+        "id": 9,
         "tanggal": "2024-06-08",
         "lokasi": "SMP Negeri 1 Sukagumiwang",
         "kabupaten": "Indramayu",
@@ -294,7 +308,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+bullying+smp+indramayu+video+viral"
     },
     {
-        "id": 9,
+        "id": 10,
         "tanggal": "2024-01-15",
         "lokasi": "SMA Negeri 1 Stabat",
         "kabupaten": "Langkat",
@@ -308,7 +322,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+bullying+sma+stabat+langkat+jilbab"
     },
     {
-        "id": 10,
+        "id": 11,
         "tanggal": "2023-10-09",
         "lokasi": "SD Negeri 01 Muktiharjo Kidul",
         "kabupaten": "Semarang",
@@ -322,7 +336,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+kekerasan+sd+semarang+muktiharjo"
     },
     {
-        "id": 11,
+        "id": 12,
         "tanggal": "2024-09-17",
         "lokasi": "Institut Pemerintahan Dalam Negeri (IPDN)",
         "kabupaten": "Sumedang",
@@ -336,7 +350,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=pemecatan+praja+ipdn+kasus+kekerasan"
     },
     {
-        "id": 12,
+        "id": 13,
         "tanggal": "2024-04-18",
         "lokasi": "Pondok Pesantren Tartibul Lisan",
         "kabupaten": "Jambi",
@@ -350,7 +364,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=santri+jambi+dianiaya+senior+tartibul+lisan"
     },
     {
-        "id": 13,
+        "id": 14,
         "tanggal": "2023-11-01",
         "lokasi": "SMA Negeri 1 Geger",
         "kabupaten": "Madiun",
@@ -364,7 +378,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+pengeroyokan+pelajar+sma+madiun"
     },
     {
-        "id": 14,
+        "id": 15,
         "tanggal": "2024-10-02",
         "lokasi": "Universitas Udayana (Unud)",
         "kabupaten": "Badung",
@@ -378,7 +392,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+perundungan+satgas+ppks+unud+bali"
     },
     {
-        "id": 15,
+        "id": 16,
         "tanggal": "2024-07-29",
         "lokasi": "SMP Negeri 1 Sukabumi",
         "kabupaten": "Sukabumi",
@@ -392,7 +406,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+penganiayaan+siswa+smp+sukabumi+kakak+kelas"
     },
     {
-        "id": 16,
+        "id": 17,
         "tanggal": "2024-03-24",
         "lokasi": "SMK Negeri 2 Palembang",
         "kabupaten": "Palembang",
@@ -406,7 +420,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=tawuran+smk+palembang+pelajar+diamankan"
     },
     {
-        "id": 17,
+        "id": 18,
         "tanggal": "2024-05-20",
         "lokasi": "SD Negeri di Duren Sawit",
         "kabupaten": "Jakarta Timur",
@@ -420,7 +434,7 @@ window.BULLY_DATA = {
         "url_berita": "https://www.google.com/search?q=kasus+kekerasan+siswa+sd+duren+sawit+mata"
     },
     {
-        "id": 18,
+        "id": 19,
         "tanggal": "2023-12-14",
         "lokasi": "Pondok Pesantren di Demak",
         "kabupaten": "Demak",
@@ -432,20 +446,6 @@ window.BULLY_DATA = {
         "kronologi": "Santri berinisial F (14) meninggal dunia setelah dipukul oleh senior pondok karena dituduh keluar asrama tanpa izin pengurus.",
         "sumber": "Detik Jateng / Radar Kudus",
         "url_berita": "https://www.google.com/search?q=santri+demak+tewas+dipukul+senior+pesantren"
-    },
-    {
-        "id": 19,
-        "tanggal": "2024-11-10",
-        "lokasi": "SMA Negeri di Kota Malang",
-        "kabupaten": "Malang",
-        "provinsi": "Jawa Timur",
-        "jenjang": "SMA",
-        "kategori": "Fisik",
-        "korban": 1,
-        "status_hukum": "4 Siswa Dikeluarkan & Penyelidikan Polresta",
-        "kronologi": "Siswi SMA berinisial I (16) mengalami luka lebam berat dan trauma setelah dikeroyok oleh empat teman sekolahnya di luar area gerbang sekolah.",
-        "sumber": "CNN Indonesia / Tirto.id",
-        "url_berita": "https://www.google.com/search?q=kasus+siswi+sma+malang+dikeroyok+dikeluarkan"
     },
     {
         "id": 20,
