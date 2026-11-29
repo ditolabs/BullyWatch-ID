@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BullyWatch ID — Pantau Kasus Perundungan & Kekerasan Institusi Pendidikan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="data.js"></script>
+<style>
+/* ── TALMO ARCHITECTURE STUDIO SYSTEM (DARK GRAPHITE & TACTICAL BLUEPRINT) ── */
+:root {
+  --bg: #07080b;
+  --surface: #0e1017;
+  --surface2: #141824;
+  --border: #1e2436;
+  --border-focus: #36405e;
+  --text: #e2e8f0;
+  --muted: #8492a6;
+  --subtle: #4b5563;
+  --red: #f43f5e;
+  --red-dim: rgba(244,63,94,0.12);
+  --cyan: #06b6d4;
+  --cyan-dim: rgba(6,182,212,0.12);
+  --amber: #f59e0b;
+  --amber-dim: rgba(245,158,11,0.12);
+  --green: #10b981;
+  --green-dim: rgba(16,185,129,0.12);
+  --purple: #a855f7;
+  --purple-dim: rgba(168,85,247,0.12);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  background-image: 
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: -1px -1px;
+  min-height: 100vh;
+}
+
+/* Blueprint Header */
+.telemetry-bar {
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+  padding: 6px 16px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+}
+.telemetry-status { display: flex; align-items: center; gap: 8px; }
+.pulse-dot {
+  width: 6px; height: 6px;
+  background: var(--red);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--red);
+  animation: pulse 2s infinite ease-in-out;
+}
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+header {
+  padding: 24px 20px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(7, 8, 11, 0.85);
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.brand-title {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.brand-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  padding: 2px 6px;
+  background: var(--red-dim);
+  color: var(--red);
+  border: 1px solid var(--red);
+  border-radius: 4px;
+}
+.brand-desc {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* Talmo Architectural KPI Matrix */
+.kpi-matrix {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+  position: relative;
+  z-index: 5;
+}
+.kpi-cell {
+  padding: 18px 20px;
+  border-right: 1px solid var(--border);
+  position: relative;
+  transition: background .2s;
+}
+.kpi-cell:last-child { border-right: none; }
+.kpi-cell:hover { background: var(--surface); }
+.kpi-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+}
+.kpi-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin: 6px 0 2px 0;
+}
+.kpi-num.red { color: var(--red); }
+.kpi-num.cyan { color: var(--cyan); }
+.kpi-num.amber { color: var(--amber); }
+.kpi-num.green { color: var(--green); }
+.kpi-sub { font-size: 11px; color: var(--subtle); }
+
+/* Main Layout Grid */
+.app-container {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  min-height: calc(100vh - 180px);
+}
+@media (max-width: 900px) {
+  .app-container { grid-template-columns: 1fr; }
+  .kpi-matrix { grid-template-columns: repeat(2, 1fr); }
+  .kpi-cell:nth-child(2) { border-right: none; }
+  .kpi-cell:nth-child(1), .kpi-cell:nth-child(2) { border-bottom: 1px solid var(--border); }
+}
+
+/* Sidebar Filters */
+aside {
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  padding: 20px;
+}
+.filter-group { margin-bottom: 16px; }
+.filter-group label {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+.filter-control {
+  width: 100%;
+  padding: 10px 12px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  font-size: 13px;
+  outline: none;
+  transition: border-color .2s;
+  min-height: 44px;
+}
+.filter-control:focus { border-color: var(--cyan); }
+
+/* Main Stage */
+main {
+  padding: 24px 24px 60px 24px;
+  overflow-x: hidden;
+}
+
+/* Map & Analytics Section */
+.stage-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+@media (max-width: 1024px) { .stage-grid { grid-template-columns: 1fr; } }
+
+.tactical-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.panel-header {
+  padding: 10px 16px;
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#mapContainer { height: 320px; width: 100%; z-index: 1; }
+.chart-wrap { padding: 16px; height: 320px; }
+
+/* Action Toolbar */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.toolbar-count {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--muted);
+}
+.view-btn-group {
+  display: flex;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.view-btn {
+  padding: 8px 14px;
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .2s;
+  min-height: 44px;
+}
+.view-btn.active {
+  background: var(--cyan-dim);
+  color: var(--cyan);
+}
+
+/* Incident Cards */
+.cases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+.case-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 18px;
+  transition: transform .2s, border-color .2s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.case-card:hover {
+  border-color: var(--border-focus);
+  transform: translateY(-2px);
+}
+.case-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+.badge-jenjang {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--purple-dim);
+  color: var(--purple);
+  border: 1px solid var(--purple);
+}
+.badge-kategori {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--red-dim);
+  color: var(--red);
+  border: 1px solid var(--red);
+}
+.case-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+.case-geo {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.case-kronologi {
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.5;
+  margin-bottom: 14px;
+  flex-grow: 1;
+}
+.case-meta {
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: var(--muted);
+}
+.status-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--amber-dim);
+  color: var(--amber);
+  border: 1px solid var(--amber);
+}
+
+/* Ethics Disclaimer Footer */
+footer {
+  padding: 24px 20px;
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+  text-align: center;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+footer a { color: var(--cyan); text-decoration: none; }
+
+/* Empty state */
+.empty-box {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+}
+</style>
+</head>
+<body>
+
+<div class="telemetry-bar">
+  <div class="telemetry-status">
+    <div class="pulse-dot"></div>
+    <span>BULLETIN AKTIF // PEMANTAUAN KEKERASAN DAN PERUNDUNGAN TERBUKA INDONESIA</span>
+  </div>
+  <div style="font-family:'JetBrains Mono',monospace;">UU NO. 35/2014 & UU SPPA COMPLIANT</div>
+</div>
+
+<header>
+  <div>
+    <div class="brand-title">
+      <span>BullyWatch ID</span>
+      <span class="brand-tag">PANTAU MANDIRI</span>
+    </div>
+    <div class="brand-desc">Basis Data Terbuka Insiden Perundungan & Kekerasan Institusi Pendidikan di Indonesia</div>
+  </div>
+  <div style="font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--muted);">
+    Diperbarui Otomatis via GitHub Actions + Gemini AI
+  </div>
+</header>
+
+<div class="kpi-matrix">
+  <div class="kpi-cell">
+    <div class="kpi-tag"><span>INSIDEN TERCATAT</span><span style="color:var(--cyan)">▲</span></div>
+    <div class="kpi-num cyan" id="kpiTotalKasus">0</div>
+    <div class="kpi-sub">Kasus terverifikasi media</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kpi-tag"><span>TOTAL KORBAN</span><span style="color:var(--red)">●</span></div>
+    <div class="kpi-num red" id="kpiTotalKorban">0</div>
+    <div class="kpi-sub">Siswa / Mahasiswa / Taruna</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kpi-tag"><span>VONIS & SANKSI HUKUM</span><span style="color:var(--amber)">■</span></div>
+    <div class="kpi-num amber" id="kpiTotalSanksi">0</div>
+    <div class="kpi-sub">DO / Skors / Vonis Pengadilan</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kpi-tag"><span>WILAYAH TERDAMPAK</span><span style="color:var(--green)">◆</span></div>
+    <div class="kpi-num green" id="kpiTotalProvinsi">0</div>
+    <div class="kpi-sub">Provinsi di Indonesia</div>
+  </div>
+</div>
+
+<div class="app-container">
+  <aside>
+    <div class="filter-group">
+      <label>Cari Kata Kunci</label>
+      <input type="text" id="filterKeyword" class="filter-control" placeholder="Cth: Undip, Cilacap, senior..." oninput="applyFilters()">
+    </div>
+
+    <div class="filter-group">
+      <label>Jenjang Institusi</label>
+      <select id="filterJenjang" class="filter-control" onchange="applyFilters()">
+        <option value="">Semua Jenjang</option>
+        <option value="SD">SD (Sekolah Dasar)</option>
+        <option value="SMP">SMP / MTs</option>
+        <option value="SMA">SMA / MA</option>
+        <option value="SMK">SMK</option>
+        <option value="Perguruan Tinggi">Perguruan Tinggi / Universitas</option>
+        <option value="Kedinasan">Kedinasan</option>
+        <option value="Keagamaan / Asrama">Keagamaan / Asrama</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label>Kategori Kasus</label>
+      <select id="filterKategori" class="filter-control" onchange="applyFilters()">
+        <option value="">Semua Kategori</option>
+        <option value="Fisik">Penganiayaan Fisik</option>
+        <option value="Verbal & Relasional">Verbal & Pengucilan</option>
+        <option value="Cyberbullying">Cyberbullying</option>
+        <option value="Hazing & Pemerasan">Hazing / Senioritas / Pemerasan</option>
+        <option value="Geng / Fisik">Geng Sekolah</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label>Provinsi</label>
+      <select id="filterProvinsi" class="filter-control" onchange="applyFilters()">
+        <option value="">Semua Provinsi</option>
+      </select>
+    </div>
+
+    <button onclick="resetFilters()" class="filter-control" style="background:var(--surface2); cursor:pointer; font-weight:600; text-align:center; margin-top:8px;">
+      ↺ Reset Semua Filter
+    </button>
+  </aside>
+
+  <main>
+    <div class="stage-grid">
+      <div class="tactical-panel">
+        <div class="panel-header">
+          <span>PETA TAKTIS SEBARAN KASUS (LEAFLET)</span>
+          <span style="color:var(--cyan)">GPS RADAR</span>
+        </div>
+        <div id="mapContainer"></div>
+      </div>
+
+      <div class="tactical-panel">
+        <div class="panel-header">
+          <span>TREN INSIDEN & JENJANG (CHART.JS)</span>
+          <span style="color:var(--purple)">ANALYTICS</span>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="analyticsChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="toolbar-count" id="countLabel">Memuat kasus...</div>
+      <div class="view-btn-group">
+        <button id="btnCards" class="view-btn active" onclick="switchView('cards')">KARTU</button>
+        <button id="btnTable" class="view-btn" onclick="switchView('table')">TABEL</button>
+      </div>
+    </div>
+
+    <div id="casesContainer" class="cases-grid"></div>
+  </main>
+</div>
+
+<footer>
+  <p><strong>Standar Etika & Kepatuhan Hukum:</strong> Seluruh data perundungan anak di bawah umur yang ditampilkan wajib disamarkan identitas aslinya sesuai dengan amanat UU No. 35 Tahun 2014 tentang Perlindungan Anak dan UU No. 11 Tahun 2012 tentang Sistem Peradilan Pidana Anak (SPPA). Setiap insiden wajib memiliki tautan rujukan media terverifikasi.</p>
+  <p style="margin-top:8px;">Dikelola oleh <a href="https://github.com/ditolabs" target="_blank">ditolabs</a> · Terbuka & Independen · 2026</p>
+</footer>
+
+<script>
+// ── DATA INGESTION ────────────────────────────────────────────────────────────
+let RAW_CASES = (window.BULLY_DATA?.cases || []);
+let GEO_COORDS = (window.BULLY_DATA?.geoCoords || {});
+
+let filteredList = [];
+let currentView = 'cards';
+let mapInstance = null;
+let markersLayer = null;
+let chartInstance = null;
+
+// ── INIT ──────────────────────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', () => {
+  populateProvinsiOptions();
+  initMap();
+  initChart();
+  applyFilters();
+});
+
+function populateProvinsiOptions() {
+  const sel = document.getElementById('filterProvinsi');
+  const provs = [...new Set(RAW_CASES.map(c => c.provinsi))].sort();
+  provs.forEach(p => {
+    const opt = document.createElement('option');
+    opt.value = p;
+    opt.textContent = p;
+    sel.appendChild(opt);
+  });
+}
+
+// ── LEAFLET MAP ───────────────────────────────────────────────────────────────
+function initMap() {
+  const mapEl = document.getElementById('mapContainer');
+  if (!mapEl) return;
+
+  mapInstance = L.map('mapContainer', {
+    center: [-2.5489, 118.0149],
+    zoom: 5,
+    zoomControl: true
+  });
+
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO',
+    subdomains: 'abcd',
+    maxZoom: 18
+  }).addTo(mapInstance);
+
+  markersLayer = L.layerGroup().addTo(mapInstance);
+}
+
+function updateMap() {
+  if (!markersLayer) return;
+  markersLayer.clearLayers();
+
+  filteredList.forEach(c => {
+    let coords = [c.lat, c.lng];
+    if (!c.lat || !c.lng) {
+      coords = GEO_COORDS[c.kabupaten] || GEO_COORDS[c.provinsi];
+    }
+    if (coords && coords[0] && coords[1]) {
+      const circle = L.circleMarker(coords, {
+        radius: 7,
+        fillColor: '#f43f5e',
+        color: '#ffffff',
+        weight: 1.5,
+        opacity: 0.9,
+        fillOpacity: 0.8
+      });
+
+      circle.bindPopup(`
+        <div style="font-family:'Plus Jakarta Sans',sans-serif; color:#0f172a; font-size:12px;">
+          <b style="color:#e11d48">${c.lokasi}</b><br/>
+          <span>${c.kabupaten}, ${c.provinsi}</span><br/>
+          <span style="font-size:10px; color:#64748b;">${c.tanggal} · Korban: ${c.korban}</span><br/>
+          <p style="margin-top:4px; font-size:11px;">${c.kronologi}</p>
+        </div>
+      `);
+      markersLayer.addLayer(circle);
+    }
+  });
+}
+
+// ── CHART.JS ──────────────────────────────────────────────────────────────────
+function initChart() {
+  const ctx = document.getElementById('analyticsChart');
+  if (!ctx) return;
+
+  // Hitung jumlah kasus per jenjang
+  const counts = {};
+  RAW_CASES.forEach(c => {
+    counts[c.jenjang] = (counts[c.jenjang] || 0) + 1;
+  });
+
+  const labels = Object.keys(counts);
+  const data = Object.values(counts);
+
+  chartInstance = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: labels,
+      datasets: [{
+        label: 'Jumlah Kasus Terverifikasi',
+        data: data,
+        backgroundColor: 'rgba(6, 182, 212, 0.5)',
+        borderColor: '#06b6d4',
+        borderWidth: 1.5,
+        borderRadius: 4
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false }
+      },
+      scales: {
+        x: {
+          grid: { color: '#1e2436' },
+          ticks: { color: '#8492a6', font: { family: 'JetBrains Mono', size: 10 } }
+        },
+        y: {
+          grid: { color: '#1e2436' },
+          ticks: { color: '#8492a6', font: { family: 'JetBrains Mono', size: 10 }, stepSize: 1 }
+        }
+      }
+    }
+  });
+}
+
+// ── FILTERS & STATS ───────────────────────────────────────────────────────────
+function applyFilters() {
+  const kw = (document.getElementById('filterKeyword')?.value || '').toLowerCase();
+  const jenjang = document.getElementById('filterJenjang')?.value || '';
+  const kategori = document.getElementById('filterKategori')?.value || '';
+  const prov = document.getElementById('filterProvinsi')?.value || '';
+
+  filteredList = RAW_CASES.filter(c => {
+    if (kw) {
+      const hay = [c.lokasi, c.kabupaten, c.provinsi, c.kronologi, c.sumber].join(' ').toLowerCase();
+      if (!hay.includes(kw)) return false;
+    }
+    if (jenjang && c.jenjang !== jenjang) return false;
+    if (kategori && c.kategori !== kategori) return false;
+    if (prov && c.provinsi !== prov) return false;
+    return true;
+  });
+
+  updateKPIs();
+  renderList();
+  updateMap();
+}
+
+function resetFilters() {
+  document.getElementById('filterKeyword').value = '';
+  document.getElementById('filterJenjang').value = '';
+  document.getElementById('filterKategori').value = '';
+  document.getElementById('filterProvinsi').value = '';
+  applyFilters();
+}
+
+function updateKPIs() {
+  const totalKasus = filteredList.length;
+  const totalKorban = filteredList.reduce((acc, c) => acc + (c.korban || 1), 0);
+  const totalSanksi = filteredList.filter(c => c.status_hukum && !c.status_hukum.toLowerCase().includes('belum')).length;
+  const provSet = new Set(filteredList.map(c => c.provinsi));
+
+  document.getElementById('kpiTotalKasus').textContent = totalKasus;
+  document.getElementById('kpiTotalKorban').textContent = totalKorban;
+  document.getElementById('kpiTotalSanksi').textContent = totalSanksi;
+  document.getElementById('kpiTotalProvinsi').textContent = provSet.size;
+
+  document.getElementById('countLabel').textContent = `Menampilkan ${totalKasus} dari total ${RAW_CASES.length} kasus terverifikasi`;
+}
+
+// ── VIEW RENDERING ────────────────────────────────────────────────────────────
+function switchView(v) {
+  currentView = v;
+  document.getElementById('btnCards').classList.toggle('active', v === 'cards');
+  document.getElementById('btnTable').classList.toggle('active', v === 'table');
+  renderList();
+}
+
+function renderList() {
+  const container = document.getElementById('casesContainer');
+  if (!container) return;
+
+  if (filteredList.length === 0) {
+    container.innerHTML = `
+      <div class="empty-box">
+        <div style="font-size:32px; margin-bottom:12px;">🔍</div>
+        <div style="font-size:16px; font-weight:700; color:var(--text)">Tidak ada insiden yang cocok</div>
+        <div style="font-size:12px; color:var(--muted); margin-top:4px;">Coba sesuaikan kata kunci atau bersihkan pilihan filter Anda.</div>
+      </div>
+    `;
+    return;
+  }
+
+  if (currentView === 'cards') {
+    container.className = 'cases-grid';
+    container.innerHTML = filteredList.map(c => `
+      <div class="case-card">
+        <div>
+          <div class="case-top">
+            <span class="badge-jenjang">${c.jenjang}</span>
+            <span class="badge-kategori">${c.kategori}</span>
+          </div>
+          <div class="case-title">${c.lokasi}</div>
+          <div class="case-geo">📍 ${c.kabupaten}, ${c.provinsi} · 📅 ${c.tanggal}</div>
+          <div class="case-kronologi">${c.kronologi}</div>
+        </div>
+        <div>
+          <div class="case-meta">
+            <span class="status-pill">⚖️ ${c.status_hukum}</span>
+            <a href="${c.url_berita}" target="_blank" style="color:var(--cyan); text-decoration:none; font-family:'JetBrains Mono',monospace;">Sumber ↗</a>
+          </div>
+        </div>
+      </div>
+    `).join('');
+  } else {
+    container.className = '';
+    container.innerHTML = `
+      <div style="overflow-x:auto; background:var(--surface); border:1px solid var(--border); border-radius:8px;">
+        <table style="width:100%; border-collapse:collapse; font-size:12px; text-align:left;">
+          <thead style="background:var(--surface2); font-family:'JetBrains Mono',monospace; color:var(--muted);">
+            <tr>
+              <th style="padding:12px 16px;">TANGGAL</th>
+              <th style="padding:12px 16px;">LOKASI / INSTITUSI</th>
+              <th style="padding:12px 16px;">WILAYAH</th>
+              <th style="padding:12px 16px;">JENJANG</th>
+              <th style="padding:12px 16px;">KORBAN</th>
+              <th style="padding:12px 16px;">STATUS HUKUM</th>
+              <th style="padding:12px 16px;">SUMBER</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${filteredList.map(c => `
+              <tr style="border-bottom:1px solid var(--border);">
+                <td style="padding:12px 16px; font-family:'JetBrains Mono',monospace;">${c.tanggal}</td>
+                <td style="padding:12px 16px; font-weight:600; color:var(--text);">${c.lokasi}</td>
+                <td style="padding:12px 16px; color:var(--muted);">${c.kabupaten}, ${c.provinsi}</td>
+                <td style="padding:12px 16px;"><span class="badge-jenjang">${c.jenjang}</span></td>
+                <td style="padding:12px 16px; font-family:'JetBrains Mono',monospace; color:var(--red); font-weight:700;">${c.korban}</td>
+                <td style="padding:12px 16px;"><span class="status-pill">${c.status_hukum}</span></td>
+                <td style="padding:12px 16px;"><a href="${c.url_berita}" target="_blank" style="color:var(--cyan); text-decoration:none;">Berita ↗</a></td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      </div>
+    `;
+  }
+}
+</script>
+</body>
+</html>

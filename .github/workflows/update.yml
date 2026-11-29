@@ -1,0 +1,38 @@
+name: Auto Update BullyWatch Database
+
+on:
+  schedule:
+    - cron: '0 1,13 * * *' # Tiap 12 jam
+  workflow_dispatch:
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Scraper & Extractor
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python updater.py
+
+      - name: Commit & Push Changes
+        run: |
+          git config --global user.name "ditolabs-bot"
+          git config --global user.email "bot@ditolabs.io"
+          git add data.js
+          if ! git diff-index --quiet HEAD; then
+            git commit -m "chore(data): auto-update incident reports [skip ci]"
+            git push origin main
+          else
+            echo "No changes detected."
+          fi
