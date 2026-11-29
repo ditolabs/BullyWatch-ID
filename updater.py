@@ -11,11 +11,17 @@ MODEL_NAME = "gemini-3.5-flash-lite"
 DATA_JS_PATH = os.path.join(os.path.dirname(__file__), "data.js")
 
 SEARCH_QUERIES = [
+    # Media Pers & Investigasi
     "kasus perundungan siswa sekolah",
     "kasus bullying siswi malang",
     "kasus penganiayaan santri pesantren",
     "kasus kekerasan taruna senior kedinasan",
-    "kasus perpeloncoan mahasiswa ospek"
+    "kasus perpeloncoan mahasiswa ospek",
+    # Investigasi Media Sosial (Viral X, Twitter, Instagram, TikTok)
+    "viral twitter kasus bullying siswa sekolah",
+    "viral x kasus perundungan santri pesantren",
+    "viral tiktok kekerasan pelajar siswa smp sma",
+    "kasus penganiayaan viral instagram sekolah"
 ]
 
 def fetch_rss_articles():
@@ -58,6 +64,8 @@ Sumber: {article['source']}
 ATURAN HUKUM KETAT (UU No. 35/2014 & UU SPPA):
 - Nama anak/korban/pelaku di bawah umur WAJIB DISAMARKAN menjadi inisial (misal: "Siswi SN (17)", "Siswa A (14)").
 - JANGAN PERNAH menampilkan nama lengkap anak di bawah umur.
+
+Tentukan juga jenis sumber berita ('Media Pers' jika dari portal berita berita nasional/lokal, atau 'Viral X (Twitter)' / 'Viral Instagram / TikTok' jika berawal dari laporan warga di media sosial).
 
 Format output WAJIB HANYA JSON tanpa blok markdown:
 {{
