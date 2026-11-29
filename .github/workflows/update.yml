@@ -2,7 +2,7 @@ name: Auto Update BullyWatch Database
 
 on:
   schedule:
-    - cron: '0 1,13 * * *' # Tiap 12 jam
+    - cron: '*/30 * * * *' # Berjalan otomatis tiap 30 menit
   workflow_dispatch:
 
 jobs:
