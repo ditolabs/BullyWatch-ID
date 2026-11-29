@@ -13,7 +13,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="data.js?v=20261129_v6_social"></script>
+<script src="data.js?v=20261129_v7_fixed"></script>
 <style>
 /* ── TALMO ARCHITECTURE STUDIO SYSTEM (DARK GRAPHITE & TACTICAL BLUEPRINT) ── */
 :root {
@@ -730,14 +730,14 @@ function switchView(v) {
 
 function getSourceBadge(sumber) {
   if (!sumber) return '<span style="font-size:10px; color:var(--muted)">📰 Media Pers</span>';
-  const s = sumber.toLowerCase();
+  const s = String(sumber).toLowerCase();
   if (s.includes('x') || s.includes('twitter')) {
-    return '<span style="font-size:10px; font-weight:700; color:#fff; background:#1da1f2; padding:2px 6px; border-radius:4px; font-family:'JetBrains Mono',monospace;">𝕏 Viral X</span>';
+    return '<span style="font-size:10px; font-weight:700; color:#fff; background:#1da1f2; padding:2px 6px; border-radius:4px; font-family:monospace;">𝕏 Viral X</span>';
   }
   if (s.includes('instagram') || s.includes('tiktok') || s.includes('sosmed') || s.includes('warga')) {
-    return '<span style="font-size:10px; font-weight:700; color:#fff; background:linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); padding:2px 6px; border-radius:4px; font-family:'JetBrains Mono',monospace;">📸 Viral Sosmed</span>';
+    return '<span style="font-size:10px; font-weight:700; color:#fff; background:linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); padding:2px 6px; border-radius:4px; font-family:monospace;">📸 Viral Sosmed</span>';
   }
-  return `<span style="font-size:10px; color:var(--cyan); font-family:'JetBrains Mono',monospace;">📰 ${sumber}</span>`;
+  return `<span style="font-size:10px; color:var(--cyan); font-family:monospace;">📰 ${sumber}</span>`;
 }
 
 function renderList() {
