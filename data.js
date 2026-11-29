@@ -1,13 +1,14 @@
 // ============================================================
 //  BullyWatch ID — Database Kasus Perundungan & Kekerasan Terbuka
-//  Diperbarui otomatis oleh Scraper + Gemini AI
+//  Diperbarui otomatis dengan Gemini AI
 //  Format: window.BULLY_DATA diakses oleh index.html
 //  Standar Etika: Anonimisasi Anak (UU No. 35/2014 & UU SPPA No. 11/2012)
+//  Rentang Data: 10 Tahun Terakhir (2016 - 2026)
 // ============================================================
 
 window.BULLY_DATA = {
 
-  lastUpdated: "2026-11-29T14:15:00Z",
+  lastUpdated: "2026-11-29T14:35:00Z",
 
   geoCoords: {
     "Jakarta Utara": [
@@ -213,6 +214,18 @@ window.BULLY_DATA = {
     "Lombok Tengah": [
         -8.708,
         116.276
+    ],
+    "Purworejo": [
+        -7.713,
+        110.008
+    ],
+    "Karanganyar": [
+        -7.596,
+        110.95
+    ],
+    "Karawang": [
+        -6.307,
+        107.307
     ]
 },
 
@@ -874,6 +887,188 @@ window.BULLY_DATA = {
         "sumber": "Detik Sulsel",
         "url_berita": "https://www.google.com/search?q=kasus+taruna+atkp+makassar+meninggal+dianiaya+senior",
         "id": 47
+    },
+    {
+        "tanggal": "2020-02-12",
+        "lokasi": "SMP Muhammadiyah Butuh",
+        "kabupaten": "Purworejo",
+        "provinsi": "Jawa Tengah",
+        "jenjang": "SMP",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "3 Pelajar ABH Divonis PN Purworejo",
+        "kronologi": "Siswi disabilitas berinisial CA (16) dianiaya dan ditendang berulang kali oleh tiga siswa laki-laki di dalam ruang kelas hingga videonya viral di media sosial.",
+        "sumber": "Viral Sosmed (Twitter) / Kompas.com",
+        "url_berita": "https://www.google.com/search?q=kasus+siswi+smp+purworejo+dibully+ditendang+tiga+siswa",
+        "id": 48
+    },
+    {
+        "tanggal": "2020-01-24",
+        "lokasi": "SMP Negeri 16 Kota Malang",
+        "kabupaten": "Malang",
+        "provinsi": "Jawa Timur",
+        "jenjang": "SMP",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "2 Pelajar Divonis Pembinaan LPKA Blitar",
+        "kronologi": "Siswa berinisial MS (13) mengalami cedera parah pada jari tengah tangan kanannya hingga harus diamputasi akibat dibanting dan dihimpit teman-temannya.",
+        "sumber": "Detik Jatim / Kompas.com",
+        "url_berita": "https://www.google.com/search?q=kasus+smpn+16+malang+jari+amputasi",
+        "id": 49
+    },
+    {
+        "tanggal": "2020-01-14",
+        "lokasi": "SMP Negeri 147 Ciracas",
+        "kabupaten": "Jakarta Timur",
+        "provinsi": "DKI Jakarta",
+        "jenjang": "SMP",
+        "kategori": "Verbal & Relasional",
+        "korban": 1,
+        "status_hukum": "Investigasi Disdik DKI & KPAI",
+        "kronologi": "Siswi berinisial SN (14) meninggal dunia setelah nekat melompat dari lantai 4 gedung sekolah, diduga akibat tekanan psikologis perundungan berkelanjutan.",
+        "sumber": "Kompas.com / Detikcom",
+        "url_berita": "https://www.google.com/search?q=siswi+smpn+147+ciracas+lompat+meninggal",
+        "id": 50
+    },
+    {
+        "tanggal": "2019-07-13",
+        "lokasi": "SMA Taruna Indonesia Palembang",
+        "kabupaten": "Palembang",
+        "provinsi": "Sumatera Selatan",
+        "jenjang": "SMA",
+        "kategori": "Fisik",
+        "korban": 2,
+        "status_hukum": "Pembina MOS Divonis 6 Tahun Penjara",
+        "kronologi": "Dua siswa baru berinisial DBW (14) dan WJ (14) meninggal dunia setelah menerima kekerasan fisik berlebihan saat masa orientasi orientasi sekolah (MOS) semi-militer.",
+        "sumber": "Kompas.com / Antaranews",
+        "url_berita": "https://www.google.com/search?q=kasus+sma+taruna+indonesia+palembang+mos+tewas",
+        "id": 51
+    },
+    {
+        "tanggal": "2019-04-06",
+        "lokasi": "SMP di Pontianak",
+        "kabupaten": "Pontianak",
+        "provinsi": "Kalimantan Barat",
+        "jenjang": "SMP",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "Diversi & Pelayanan Masyarakat LPKA",
+        "kronologi": "Kasus perselisihan antarpelajar yang melibatkan siswi berinisial AY (14) hingga mencuatkan tagar JusticeForAudrey yang viral secara nasional dan global.",
+        "sumber": "Viral X (Twitter) & Media Pers",
+        "url_berita": "https://www.google.com/search?q=kasus+audrey+pontianak+justiceforaudrey",
+        "id": 52
+    },
+    {
+        "tanggal": "2018-10-31",
+        "lokasi": "SMA Negeri 1 Bojongsoang",
+        "kabupaten": "Bandung",
+        "provinsi": "Jawa Barat",
+        "jenjang": "SMA",
+        "kategori": "Cyberbullying",
+        "korban": 1,
+        "status_hukum": "Mediasi Disdik Jabar & Sekolah",
+        "kronologi": "Siswi SMA dirundung secara masif melalui grup LINE dan Instagram oleh teman seangkatan hingga mengalami trauma sosial berat.",
+        "sumber": "Tribun Jabar",
+        "url_berita": "https://www.google.com/search?q=kasus+cyberbullying+pelajar+sma+bandung",
+        "id": 53
+    },
+    {
+        "tanggal": "2018-09-01",
+        "lokasi": "SMP Negeri di Jakarta Selatan",
+        "kabupaten": "Jakarta Selatan",
+        "provinsi": "DKI Jakarta",
+        "jenjang": "SMP",
+        "kategori": "Verbal & Relasional",
+        "korban": 1,
+        "status_hukum": "Pendampingan PPA & KPAI",
+        "kronologi": "Siswa laki-laki dikucilkan dan diperas uang sakunya setiap hari oleh kelompok senior di kantin sekolah.",
+        "sumber": "Kompas.com",
+        "url_berita": "https://www.google.com/search?q=kasus+pemerasan+siswa+smp+jakarta+selatan",
+        "id": 54
+    },
+    {
+        "tanggal": "2017-07-16",
+        "lokasi": "Universitas Gunadarma Kampus Kelapa Dua",
+        "kabupaten": "Depok",
+        "provinsi": "Jawa Barat",
+        "jenjang": "Perguruan Tinggi",
+        "kategori": "Verbal & Relasional",
+        "korban": 1,
+        "status_hukum": "Skorsing 12 Bulan untuk 3 Pelaku Mahasiswa",
+        "kronologi": "Mahasiswa berkebutuhan khusus (autisme) berinisial MF diolok-olok, ditarik ranselnya, dan dilempari tempat sampah di lorong kampus hingga videonya viral di media sosial.",
+        "sumber": "Viral Sosmed (Instagram/Twitter) / Kompas.com",
+        "url_berita": "https://www.google.com/search?q=kasus+bullying+gunadarma+mahasiswa+autis+depok",
+        "id": 55
+    },
+    {
+        "tanggal": "2017-07-14",
+        "lokasi": "Pusat Perbelanjaan Thamrin City",
+        "kabupaten": "Jakarta Pusat",
+        "provinsi": "DKI Jakarta",
+        "jenjang": "SMP",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "KJP Dicabut & Dikeluarkan dari Sekolah",
+        "kronologi": "Siswi SMP berinisial SW dianiaya, dipaksa mencium tangan, dan bersujud oleh sekelompok siswi dan siswa SMP lain di lantai atas pusat perbelanjaan.",
+        "sumber": "Viral Sosmed (Instagram/FB) / Detikcom",
+        "url_berita": "https://www.google.com/search?q=kasus+bullying+thamrin+city+siswi+smp+sujud",
+        "id": 56
+    },
+    {
+        "tanggal": "2017-05-18",
+        "lokasi": "Akademi Kepolisian (Akpol)",
+        "kabupaten": "Semarang",
+        "provinsi": "Jawa Tengah",
+        "jenjang": "Kedinasan",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "14 Taruna Akpol Dipecat & Divonis Penjara",
+        "kronologi": "Taruna tingkat II berinisial MA (20) meninggal dunia akibat gagal napas usai dianiaya dan dipukul oleh para taruna tingkat III di gudang flat Akpol.",
+        "sumber": "Kompas.com / Detikcom",
+        "url_berita": "https://www.google.com/search?q=kasus+taruna+akpol+adam+tewas+dianiaya+senior",
+        "id": 57
+    },
+    {
+        "tanggal": "2017-01-20",
+        "lokasi": "Diksar The Great Camping (TGC) Mapala UII / Gunung Lawu",
+        "kabupaten": "Karanganyar",
+        "provinsi": "Jawa Tengah",
+        "jenjang": "Perguruan Tinggi",
+        "kategori": "Hazing & Pemerasan",
+        "korban": 3,
+        "status_hukum": "2 Panitia Divonis Penjara PN Karanganyar",
+        "kronologi": "Tiga mahasiswa baru UII Yogyakarta meninggal dunia akibat kekerasan fisik, pemukulan rotan, dan siksaan fisik saat pendidikan dasar pecinta alam di lereng Gunung Lawu.",
+        "sumber": "Tempo.co / Kompas.com",
+        "url_berita": "https://www.google.com/search?q=kasus+diksar+mapala+uii+gunung+lawu+meninggal",
+        "id": 58
+    },
+    {
+        "tanggal": "2016-10-25",
+        "lokasi": "SMK Negeri di Karawang",
+        "kabupaten": "Karawang",
+        "provinsi": "Jawa Barat",
+        "jenjang": "SMK",
+        "kategori": "Geng / Fisik",
+        "korban": 1,
+        "status_hukum": "Proses Hukum Polres Karawang",
+        "kronologi": "Aksi kekerasan dan penghadangan bersenjata tajam antarkelompok pelajar SMK di jalur pantura yang menewaskan satu pelajar yunior.",
+        "sumber": "Radar Karawang",
+        "url_berita": "https://www.google.com/search?q=tawuran+smk+karawang+korban+pelajar",
+        "id": 59
+    },
+    {
+        "tanggal": "2016-09-18",
+        "lokasi": "SD Negeri 07 Pagi Kebayoran Lama",
+        "kabupaten": "Jakarta Selatan",
+        "provinsi": "DKI Jakarta",
+        "jenjang": "SD",
+        "kategori": "Fisik",
+        "korban": 1,
+        "status_hukum": "Pendampingan Psikologis & Rekomendasi KPAI",
+        "kronologi": "Siswa kelas 2 SD berinisial NA (8) meninggal dunia setelah dipukul dan ditendang di bagian dada oleh teman sekelasnya saat lomba mewarnai.",
+        "sumber": "Detikcom / Tempo.co",
+        "url_berita": "https://www.google.com/search?q=siswa+sd+kebayoran+lama+tewas+dipukul+teman",
+        "id": 60
     }
 ]
 };
