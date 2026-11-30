@@ -797,10 +797,10 @@ function updateMap() {
 
       circle.bindPopup(`
         <div style="font-family:'Plus Jakarta Sans',sans-serif; color:#0f172a; font-size:12px;">
-          <b style="color:#e11d48">${c.lokasi}</b><br/>
-          <span>${c.kabupaten}, ${c.provinsi}</span><br/>
+          <b style="color:#e11d48">${c.lokasi || c.namaInstitusi || "Institusi Pendidikan"}</b><br/>
+          <span>${c.kabupaten || c.wilayah || "Wilayah"}, ${c.provinsi}</span><br/>
           <span style="font-size:10px; color:#64748b;">${c.tanggal} · Korban: ${c.korban}</span><br/>
-          <p style="margin-top:4px; font-size:11px;">${c.kronologi}</p>
+          <p style="margin-top:4px; font-size:11px;">${c.kronologi || c.deskripsi || "-"}</p>
         </div>
       `);
       markersLayer.addLayer(circle);
@@ -981,13 +981,13 @@ function renderList() {
             </div>
             <div>${getSourceBadge(c.sumber)}</div>
           </div>
-          <div class="case-title">${c.lokasi}</div>
-          <div class="case-geo">📍 ${c.kabupaten}, ${c.provinsi} · 📅 ${c.tanggal}</div>
-          <div class="case-kronologi">${c.kronologi}</div>
+          <div class="case-title">${c.lokasi || c.namaInstitusi || "Institusi Pendidikan"}</div>
+          <div class="case-geo">📍 ${c.kabupaten || c.wilayah || "Wilayah"}, ${c.provinsi} · 📅 ${c.tanggal}</div>
+          <div class="case-kronologi">${c.kronologi || c.deskripsi || "-"}</div>
         </div>
         <div>
           <div class="case-meta">
-            <span class="status-pill">⚖️ ${c.status_hukum}</span>
+            <span class="status-pill">⚖️ ${c.status_hukum || c.sanksiHukum || "Dalam Penanganan"}</span>
             ${getSourceBadge(c.sumber)} <a href="${c.url_berita}" target="_blank" style="color:var(--text); text-decoration:none; font-size:11px; margin-left:6px; font-family:'JetBrains Mono',monospace;">Rujukan ↗</a>
           </div>
         </div>
@@ -1013,11 +1013,11 @@ function renderList() {
             ${filteredList.map(c => `
               <tr style="border-bottom:1px solid var(--border);">
                 <td style="padding:12px 16px; font-family:'JetBrains Mono',monospace;">${c.tanggal}</td>
-                <td style="padding:12px 16px; font-weight:600; color:var(--text);">${c.lokasi}</td>
-                <td style="padding:12px 16px; color:var(--muted);">${c.kabupaten}, ${c.provinsi}</td>
+                <td style="padding:12px 16px; font-weight:600; color:var(--text);">${c.lokasi || c.namaInstitusi || "Institusi Pendidikan"}</td>
+                <td style="padding:12px 16px; color:var(--muted);">${c.kabupaten || c.wilayah || "Wilayah"}, ${c.provinsi}</td>
                 <td style="padding:12px 16px;"><span class="badge-jenjang">${c.jenjang}</span></td>
                 <td style="padding:12px 16px; font-family:'JetBrains Mono',monospace; color:var(--red); font-weight:700;">${c.korban}</td>
-                <td style="padding:12px 16px;"><span class="status-pill">${c.status_hukum}</span></td>
+                <td style="padding:12px 16px;"><span class="status-pill">${c.status_hukum || c.sanksiHukum || "Dalam Penanganan"}</span></td>
                 <td style="padding:12px 16px;">${getSourceBadge(c.sumber)} <a href="${c.url_berita}" target="_blank" style="color:var(--text); text-decoration:none; font-size:11px; margin-left:6px;">↗</a></td>
               </tr>
             `).join('')}
